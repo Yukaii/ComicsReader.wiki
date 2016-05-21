@@ -1,4 +1,4 @@
-以目前的 `develop` branch 上的 DM5 爬蟲，[`dm5.js`](https://github.com/Yukaii/ComicsScroller/blob/develop/src/comics/dm5.js) 為例，列出需實作的內容。
+以目前的 `develop` branch 上的 DM5 漫畫爬蟲，[`dm5.js`](https://github.com/Yukaii/ComicsScroller/blob/develop/src/comics/dm5.js) 為例，列出需實作的內容。
 
 ### 實作
 
